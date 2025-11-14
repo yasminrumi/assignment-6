@@ -1,0 +1,21 @@
+{
+  "name": "api-assignment",
+  "version": "1.0.0",
+  "description": "REST API assignment with CRUD + search + Jest testing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "body-parser": "^1.20.3",
+    "swagger-ui-express": "^4.6.3",
+    "yamljs": "^0.3.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3"
+  },
+  "type": "module"
+}

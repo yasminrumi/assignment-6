@@ -1,0 +1,46 @@
+# -------------------------------------------------- #
+# Example .gitignore file
+# -------------------------------------------------- #
+
+# 1. Operating System and Editor Files
+# ------------------------------------
+.DS_Store           # Mac OS X folder settings
+Thumbs.db           # Windows thumbnail cache
+ehthumbs.db         # Windows
+Desktop.ini         # Windows
+*.swp               # Vim swap files
+.vscode/            # VS Code settings folder
+.idea/              # JetBrains IDE (IntelliJ, PyCharm, etc) settings folder
+
+# 2. Build Artifacts and Temporary Files
+# --------------------------------------
+/build/             # Common build output directory
+/dist/              # Common distribution directory
+/temp/              # Temporary files directory
+*.log               # Log files
+*.tmp               # Temporary files
+*.zip               # Archive files (usually better to track source code)
+*.rar
+*.7z
+
+# 3. Dependency Directories
+# -------------------------
+# Node.js
+node_modules/
+
+# Python
+__pycache__/
+.venv/
+venv/
+
+# Ruby
+vendor/bundle
+
+# Maven/Java
+target/
+
+# 4. Sensitive or User-Specific Configuration
+# -------------------------------------------
+.env                # Environment variables file (secrets, credentials)
+config.local.json   # Local configuration file that shouldn't be shared
+*.key               # Private key files
